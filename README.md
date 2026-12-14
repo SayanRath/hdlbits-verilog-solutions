@@ -5,9 +5,9 @@ This repository contains my personal solutions and self-written testbenches for 
 Unlike standard solution repositories, each module here is paired with a functional testbench to verify edge cases, timing, and waveform behavior locally.
 
 ## 🛠️ Tools & Simulation Setup
-* **Language:** Verilog / SystemVerilog (IEEE 1364 / 1800)
-* **Simulator:** Icarus Verilog (`iverilog`) / ModelSim *(update with your tool)*
-* **Waveform Viewer:** GTKWave *(update with your tool)*
+* **Language:** Verilog 
+* **Simulator:** Icarus Verilog (`iverilog`) / ModelSim 
+* **Waveform Viewer:** GTKWave
 
 ### Running a Simulation Locally
 To compile and run a testbench using Icarus Verilog:
@@ -37,7 +37,7 @@ The problems are organized to match the official HDLBits curriculum:
 
 ## 📊 Progress Tracker
 * [x] **Getting Started** (2/2)
-* [ ] **Verilog Language** (In Progress)
+* [ ] **Verilog Language** (In progress)
 * [ ] **Circuits**
   * [ ] Combinational Logic
   * [ ] Sequential Logic
